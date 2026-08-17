@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UPI Fraud Reporting Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>ShieldPay: UPI Scam Reporting Portal</h1>
+    </header>
+
+    <div id="toast" class="toast"></div>
+
+    <section class="form-section">
+      <h2>Report an Incident</h2>
+      <!-- onsubmit prevents full browser page reload -->
+      <form id="fraudForm" onsubmit="handleFormSubmit(event); return false;">
+        <input type="text" id="reporterName" placeholder="Full Name" required />
+        <input type="text" id="contact" placeholder="Phone / Email" required />
+        <input type="date" id="incidentDate" required />
+        <input type="text" id="transactionId" placeholder="UPI Ref / Transaction ID" required />
+        <input type="number" id="amount" placeholder="Amount (INR)" required />
+        <select id="incidentType">
+          <option value="Phishing Call/SMS">Phishing Call/SMS</option>
+          <option value="Fake QR Code">Fake QR Code</option>
+          <option value="Unauthorized Debit">Unauthorized Debit</option>
+          <option value="Other">Other Digital Scam</option>
+        </select>
+        <textarea id="description" placeholder="Describe how the fraud occurred..." rows="3"></textarea>
+        <button type="submit">Submit Incident Report</button>
+      </form>
+    </section>
+
+    <section class="filter-section">
+      <h2>Reported Incidents</h2>
+      <div class="controls">
+        <input type="text" id="searchInput" placeholder="Search by Transaction ID or keyword...">
+        <select id="filterType">
+          <option value="">All Types</option>
+          <option value="Phishing Call/SMS">Phishing Call/SMS</option>
+          <option value="Fake QR Code">Fake QR Code</option>
+          <option value="Unauthorized Debit">Unauthorized Debit</option>
+          <option value="Other">Other Digital Scam</option>
+        </select>
+      </div>
+    </section>
+
+    <div id="reportList" class="report-grid"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

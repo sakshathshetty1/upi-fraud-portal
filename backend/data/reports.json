@@ -1,0 +1,77 @@
+[
+  {
+    "id": "RPT-1786896638705",
+    "reporterName": "ram prasad",
+    "contact": "89843933333",
+    "incidentDate": "2026-08-03",
+    "transactionId": "623984150722",
+    "amount": 40000,
+    "incidentType": "Phishing Call/SMS",
+    "description": "Ramesh smiled as the lunch rush paid via the counter QR code, unaware of the thin sticker peeled off by his thumb that night. His bank account was completely empty, while a stranger miles away celebrated a free feast.",
+    "status": "Resolved",
+    "createdAt": "2026-08-16T16:10:38.705Z",
+    "updatedAt": "2026-08-16T16:19:55.964Z"
+  },
+  {
+    "id": "RPT-1786896847187",
+    "reporterName": "ram prasad",
+    "contact": "89843933333",
+    "incidentDate": "2026-08-05",
+    "transactionId": "623984150722",
+    "amount": 400,
+    "incidentType": "Fake QR Code",
+    "description": "Ramesh smiled as the lunch rush paid via the counter QR code, unaware of the thin sticker peeled off by his thumb that night. His bank account was completely empty, while a stranger miles away celebrated a free feast.",
+    "status": "Resolved",
+    "createdAt": "2026-08-16T16:14:07.187Z",
+    "updatedAt": "2026-08-16T16:19:49.792Z"
+  },
+  {
+    "id": "RPT-1786897182428",
+    "reporterName": "ram prasad",
+    "contact": "89843933333",
+    "incidentDate": "2026-08-27",
+    "transactionId": "623984150722",
+    "amount": 48498,
+    "incidentType": "Phishing Call/SMS",
+    "description": "Ramesh smiled as the lunch rush paid via the counter QR code, unaware of the thin sticker peeled off by his thumb that night. His bank account was completely empty, while a stranger miles away celebrated a free feast.",
+    "status": "Resolved",
+    "createdAt": "2026-08-16T16:19:42.428Z",
+    "updatedAt": "2026-08-16T16:20:02.538Z"
+  },
+  {
+    "id": "RPT-1786897329989",
+    "reporterName": "ram prasad",
+    "contact": "89843933333",
+    "incidentDate": "2026-08-07",
+    "transactionId": "623984150722",
+    "amount": 445,
+    "incidentType": "Phishing Call/SMS",
+    "description": "mklmk",
+    "status": "Pending",
+    "createdAt": "2026-08-16T16:22:09.989Z"
+  },
+  {
+    "id": "RPT-1786897353592",
+    "reporterName": "ram prasad",
+    "contact": "89843933333",
+    "incidentDate": "2026-08-08",
+    "transactionId": "623984150722",
+    "amount": -1,
+    "incidentType": "Phishing Call/SMS",
+    "description": "kn",
+    "status": "Pending",
+    "createdAt": "2026-08-16T16:22:33.592Z"
+  },
+  {
+    "id": "RPT-1786897607915",
+    "reporterName": "ram prasad",
+    "contact": "89843933333",
+    "incidentDate": "2026-08-13",
+    "transactionId": "623984150722",
+    "amount": 46517,
+    "incidentType": "Phishing Call/SMS",
+    "description": "Ramesh smiled as the lunch rush paid via the counter QR code, unaware of the thin sticker peeled off by his thumb that night. His bank account was completely empty, while a stranger miles away celebrated a free feast.",
+    "status": "Pending",
+    "createdAt": "2026-08-16T16:26:47.915Z"
+  }
+]
